@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.navigation {
+    font-family: var(--font1);;
+    background-color: rgb(186, 123, 123);
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    margin-top: 5px;
+}
+
+
+
+.content {
+
+    height: 350px;
+
+    display: flex;
+    border-radius: 10px;
+    margin-top: 3px;
+    position: relative;
+}
+
+.content::after{
+    content: "";
+    background-image: url('../img/vecteezy_man-hands-on-the-keyboard-laptop_1901261.jpg');
+    position: absolute;
+    width: 100%;
+    height: inherit;
+    opacity: 0.3;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.footer {
+
+    height: 50px;
+}
+
+.nav-left {
+    font-size: large;
+    display: flex;
+    font-family: var(--font3);
+    font-weight: 600;
+    font-size: x-large;
+    margin-bottom: 3px;
+
+}
+
+
+
+.nav-left ul {
+    display: flex;
+    align-items: center;
+    margin-left: 100px;
+}
+
+.nav-left ul li {
+    list-style: none;
+    margin: 0 14px;
+    font-family: var(--font2);
+    align-items: center;
+    font-weight: 350;
+    font-size: larger;
+}
+
+.nav-left ul a {
+    text-decoration: none;
+    color: black;
+}
+
+.navigation span{
+    margin-left: 15px;
+}
+
+.form-input {
+    padding: 1.5px 7.5px;
+    font-size: 18px;
+    border-radius: 15px;
+    border: 2px solid black;
+    margin: 0 3px;
+    font-family: var(--font1);
+    background-color:    rgb(248, 226, 226);
+    color: black;
+
+}
+
+.btn {
+    padding: 0px 15px;
+    border-radius: 6px;
+    font-size: 16px;
+    border: 1px solid black;
+    font-family: var(--font1);
+    cursor: pointer;
+    margin-right: 10px;
+    background-color:  rgb(248, 226, 226);
+    color: black;
+    transition: all 0.8s ease-in-out ;
+}
+
+.left-content{
+    font-family: var(--font2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.right-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.right-content img{
+    height: 228px;
+    width: 281px;
+
+}
+
+.btn:hover{
+    background-color:  rgb(242, 89, 89);
+}
+
+.nav-left ul a:hover{
+    color: white;
+    font-size: bolder;
+}
+
+#msg1{
+    font-size: x-large;
+    margin-left: 5vw;
+    font-weight: bolder;
+}
+
+#msg2{
+    font-size: medium;
+    font-weight: bold;
+    margin-top: 22px;
+    margin-left: 5vw ;
+}
+
+.home-articles{
+   
+
+    margin-top: 1px;
+    background-color:rgb(202, 196, 184) ;
+    border-radius: 10px;
+    position: relative;
+
+}
+
+
+
+
+.footer{
+     background:rgb(186,123,123);
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    flex-direction: column;
+}
+
+.home-article{
+    display: flex;
+    width: 85%;
+    margin-top: 30px;
+    margin-left: 80px;
+}
+
+.home-article img{
+    height: 300px;
+    width: 400px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border-radius: 50px;
+}
+
+
+.home-article-content{
+    margin-left: 50px;
+}
+
+
+.home-article-content span{
+    font-size: large;
+    font-weight: 300;
+}
+
+
+.home-article-content h3{
+    font-size:  x-large;
+    font-weight: 400;
+    text-decoration: none;
+}
+.home-article-content a{
+    text-decoration: none;
+    color: black;
+}
+.publish{
+    bottom: 0;
+    margin-left: 750px;
+    
+}
+
+.pink{
+    background-color: rgb(222, 188, 188);
+}
+
+.grey{
+    background-color:rgb(202, 196, 184) ;
+}
+
+
+.pagination ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+   
+   
+}
+
+.pagination ul li{
+    margin: 2px;
+    
+text-decoration: none;
+}
+.pagination ul a{
+ color: black;
+text-decoration: none;
+}
+
+
+.pagination{
+    margin:35px 0;
+}
+
+.pagination ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+}
+
+.pagination ul li{
+    width:45px;
+    height:45px;
+    margin:0 8px;
+    border-radius:50%;
+    background:rgb(186,123,123);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:.3s;
+}
+
+.pagination ul li:hover{
+    background:rgb(145,82,82);
+}
+
+.pagination ul li a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+}
